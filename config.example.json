@@ -1,0 +1,21 @@
+{
+  "botTokenEnv": "TELEGRAM_BOT_TOKEN",
+  "chatIdEnv": "TELEGRAM_CHAT_ID",
+  "channels": [
+    "durov",
+    "@telegram"
+  ],
+  "keywords": [
+    "critical",
+    "incident",
+    "outage"
+  ],
+  "caseSensitive": false,
+  "processExistingOnFirstRun": true,
+  "maxPostsPerChannel": 30,
+  "requestTimeoutMs": 15000,
+  "sendSilent": false,
+  "disableWebPagePreview": true,
+  "stateFile": ".state/news-parser-state.json",
+  "lockStaleMs": 600000
+}
